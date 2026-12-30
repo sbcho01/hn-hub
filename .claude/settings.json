@@ -1,11 +1,48 @@
 {
   "permissions": {
     "deny": [
-      "Read(.env*)",
-      "Read(**/*.pem)",
-      "Read(**/secrets/**)",
-      "Bash(rm -rf /)*",
-      "Bash(git push --force*)*"
+      "Read(./.env*)",
+      "Read(./**/.env*)",
+      "Read(./**/*.pem)",
+      "Read(./**/*.key)",
+      "Read(./secrets/**)",
+      "Read(./**/secrets/**)",
+      "Bash(rm -rf *)",
+      "Bash(git push *--force*)",
+      "Bash(git push -f*)",
+      "Bash(git push * -f*)",
+      "Bash(git push * +*)"
+    ],
+    "ask": [
+      "Bash(git commit)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(git clean *)",
+      "Bash(git rm *)",
+      "Bash(rm *)",
+
+      "Bash(npm install)",
+      "Bash(npm install *)",
+      "Bash(npm i *)",
+      "Bash(npm add *)",
+      "Bash(npm uninstall *)",
+      "Bash(npm remove *)",
+      "Bash(npm rm *)",
+      "Bash(npm un *)",
+      "Bash(npm r *)",
+      "Bash(npm ci)",
+      "Bash(npm ci *)",
+
+      "Bash(supabase *)",
+      "Bash(npx supabase *)",
+      "Bash(npx supabase@*)",
+      "Bash(prisma *)",
+      "Bash(npx prisma *)",
+      "Bash(npx prisma@*)",
+
+      "Bash(vercel *)",
+      "Bash(npx vercel *)",
+      "Bash(npx vercel@*)"
     ]
   }
 }
