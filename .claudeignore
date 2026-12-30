@@ -1,0 +1,15 @@
+# 의존성 및 빌드 결과물
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# 토큰을 엄청 잡아먹는 락파일/로그
+package-lock.json
+*.log
+
+# 민감 파일 및 대용량 미디어
+.env*
+public/videos/
+public/images/raw/
