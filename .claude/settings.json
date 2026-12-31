@@ -1,48 +1,78 @@
 {
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "permissions": {
-    "deny": [
-      "Read(./.env*)",
-      "Read(./**/.env*)",
-      "Read(./**/*.pem)",
-      "Read(./**/*.key)",
-      "Read(./secrets/**)",
-      "Read(./**/secrets/**)",
-      "Bash(rm -rf *)",
-      "Bash(git push *--force*)",
-      "Bash(git push -f*)",
-      "Bash(git push * -f*)",
-      "Bash(git push * +*)"
-    ],
-    "ask": [
-      "Bash(git commit)",
-      "Bash(git commit *)",
-      "Bash(git push *)",
-      "Bash(git clean *)",
-      "Bash(git rm *)",
-      "Bash(rm *)",
-
-      "Bash(npm install)",
+    "allow": [
       "Bash(npm install *)",
       "Bash(npm i *)",
       "Bash(npm add *)",
+      "Bash(npm ci *)",
+
+      "Bash(npm run dev *)",
+      "Bash(npm run build *)",
+      "Bash(npm run lint *)",
+      "Bash(npx tsc --noEmit)",
+
+      "Bash(git status *)",
+      "Bash(git diff *)",
+      "Bash(git log *)"
+    ],
+    "ask": [
       "Bash(npm uninstall *)",
       "Bash(npm remove *)",
       "Bash(npm rm *)",
       "Bash(npm un *)",
       "Bash(npm r *)",
-      "Bash(npm ci)",
-      "Bash(npm ci *)",
+      "Bash(npm update *)",
+
+      "Bash(rm *)",
 
       "Bash(supabase *)",
       "Bash(npx supabase *)",
       "Bash(npx supabase@*)",
-      "Bash(prisma *)",
-      "Bash(npx prisma *)",
-      "Bash(npx prisma@*)",
 
       "Bash(vercel *)",
       "Bash(npx vercel *)",
       "Bash(npx vercel@*)"
+    ],
+    "deny": [
+      "Read(./**/.env)",
+      "Read(./**/.env.local)",
+      "Read(./**/.env.*.local)",
+      "Read(./**/.env.development)",
+      "Read(./**/.env.production)",
+      "Read(./**/.env.test)",
+      "Read(./**/*.pem)",
+      "Read(./**/*.key)",
+      "Read(./**/secrets/**)",
+
+      "Edit(./**/.env)",
+      "Edit(./**/.env.local)",
+      "Edit(./**/.env.*.local)",
+      "Edit(./**/.env.development)",
+      "Edit(./**/.env.production)",
+      "Edit(./**/.env.test)",
+      "Edit(./**/*.pem)",
+      "Edit(./**/*.key)",
+      "Edit(./**/secrets/**)",
+
+      "Bash(rm -rf *)",
+      "Bash(rm -fr *)",
+
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(git pull *)",
+      "Bash(git reset *)",
+      "Bash(git restore *)",
+      "Bash(git checkout *)",
+      "Bash(git switch *)",
+      "Bash(git merge *)",
+      "Bash(git rebase *)",
+      "Bash(git clean *)",
+      "Bash(git stash *)",
+      "Bash(git rm *)",
+      "Bash(git branch -d *)",
+      "Bash(git branch -D *)"
     ]
   }
 }
